@@ -32,7 +32,7 @@
 | 22 | published | 性能剖析实战：火焰图、pprof、perf 与采样偏差 | 开发者工具 | 性能剖析, 火焰图, pprof, perf | performance-profiling-practice | 2026-11-28 |
 | 23 | published | 数据库查询优化：执行计划、索引与统计信息 | 开发者工具 | 数据库, 查询优化, 索引, 执行计划 | database-query-optimization | 2026-11-29 |
 | 24 | published | 分布式系统一致性：Raft、时钟与 CAP 取舍 | 开发者工具 | 分布式系统, Raft, 一致性, CAP | distributed-systems-consistency-raft | 2026-11-30 |
-| 25 | pending | 网络编程与协议：TCP、QUIC 与 HTTP/2/3 | 开发者工具 | 网络编程, TCP, QUIC, HTTP | network-programming-protocols-tcp-quic | |
+| 25 | published | 网络编程与协议：TCP、QUIC 与 HTTP/2/3 | 开发者工具 | 网络编程, TCP, QUIC, HTTP | network-programming-protocols-tcp-quic | 2026-12-01 |
 | 26 | pending | 正则表达式与解析器：NFA/DFA、PEG 与语法设计 | 开发者工具 | 正则表达式, 解析器, PEG, 编译原理 | regex-and-parser-engineering | |
 | 27 | pending | 配置管理与基础设施即代码：声明式、收敛与漂移检测 | 开发者工具 | 基础设施即代码, 配置管理, 漂移检测 | infrastructure-as-code-declarative | |
 | 28 | pending | 脚本与自动化工程：幂等、错误处理与退出码 | 开发者工具 | 脚本, 自动化, 幂等, Shell | shell-automation-engineering | |
@@ -55,6 +55,7 @@
 
 | 日期 | 标题 | slug | 分类 |
 | --- | --- | --- | --- |
+| 2026-12-01 | 网络编程与协议：TCP、QUIC 与 HTTP/2/3 | network-programming-protocols-tcp-quic | 开发者工具 |
 | 2026-11-30 | 分布式系统一致性：Raft、时钟与 CAP 取舍 | distributed-systems-consistency-raft | 开发者工具 |
 | 2026-11-29 | 数据库查询优化：执行计划、索引与统计信息 | database-query-optimization | 开发者工具 |
 | 2026-11-28 | 性能剖析实战：火焰图、pprof、perf 与采样偏差 | performance-profiling-practice | 开发者工具 |

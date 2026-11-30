@@ -2,6 +2,9 @@ baseURL = 'https://htten.cc.cd/'
 defaultContentLanguage = 'zh'
 title = 'HTTEN 的博客'
 enableGitInfo = true
+# 本站按 +08 发布：CI 在 UTC 构建，若不指定时区，00:00–08:00(+08) 发布的文章
+# 会被 Hugo 默认的 buildFuture=false 当成未来内容排除。
+timeZone = 'Asia/Shanghai'
 disablePathToLower = false
 copyright = '© 2026 HTTEN · Powered by Hugo'
 theme = 'blog'

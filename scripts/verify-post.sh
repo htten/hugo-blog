@@ -17,8 +17,20 @@ for key in title description date categories tags; do
 done
 
 DATE="$(grep '^date:' "$FILE" | head -1 | sed 's/^date: *//; s/"//g')"
-# 默认强制 date = 今天（Asia/Shanghai）；补历史日期时用 BLOG_EXPECT_DATE 显式覆盖
-TODAY="${BLOG_EXPECT_DATE:-$(TZ=Asia/Shanghai date +%F)}"
+# 默认强制 date = 今天（Asia/Shanghai）；补历史日期时用 BLOG_EXPECT_DATE 显式覆盖。
+# 注意：宿主机 Git Bash 可能缺 tzdata，`TZ=Asia/Shanghai date` 会静默回退成 UTC 日期
+# （实测返回前一天），所以优先用 WSL 取 +08 日期；WSL 不可用时才回退到宿主机 date。
+today_shanghai() {
+  if command -v wsl >/dev/null 2>&1; then
+    local d
+    if d="$(wsl -e bash -lc 'TZ=Asia/Shanghai date +%F' 2>/dev/null)"; then
+      printf '%s\n' "$d"
+      return 0
+    fi
+  fi
+  TZ=Asia/Shanghai date +%F
+}
+TODAY="${BLOG_EXPECT_DATE:-$(today_shanghai)}"
 [ "$DATE" = "$TODAY" ] || { echo "❌ date=$DATE 不等于期望日期 $TODAY（补历史日期请设 BLOG_EXPECT_DATE）"; exit 1; }
 
 # 正文行数（不含 front matter）
